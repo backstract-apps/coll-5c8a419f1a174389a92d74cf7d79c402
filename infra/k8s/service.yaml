@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: coll-5c8a419f1a174389a92d74cf7d79c402-srv
+spec:
+  selector:
+    app: coll-5c8a419f1a174389a92d74cf7d79c402
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
